@@ -1,0 +1,4 @@
+// Opt in only for an explicit App ID and a provisioning profile with Game Center.
+// Both the quick match and invitation paths use the same two-player protocol.
+CODE_SIGN_ENTITLEMENTS = GameCenter.entitlements
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) HONEYDUNE_GAME_CENTER

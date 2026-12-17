@@ -1,0 +1,52 @@
+{
+  "identifier": "F9C6EA27",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "1.99",
+      "familyShareable": false,
+      "internalID": "8F4CC51B",
+      "localizations": [
+        {
+          "description": "Remove ads from both games with one purchase.",
+          "displayName": "Remove Ads",
+          "locale": "en_US"
+        },
+        {
+          "description": "أزل إعلانات المخبز بعملية شراء واحدة.",
+          "displayName": "إزالة الإعلانات",
+          "locale": "ar"
+        }
+      ],
+      "productID": "com.honeydune.bakery.removeads",
+      "referenceName": "Honeydune Remove Ads",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "0.99",
+      "familyShareable": false,
+      "internalID": "80801234",
+      "localizations": [
+        {
+          "description": "Only exists in this Xcode test catalog.",
+          "displayName": "Local catalog check",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "test.honeydune.catalog.D76FCB50",
+      "referenceName": "Only for local testing",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_askToBuyEnabled": false,
+    "_disableDialogs": false,
+    "_locale": "en_US",
+    "_storefront": "USA"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

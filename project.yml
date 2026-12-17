@@ -1,0 +1,199 @@
+name: Honeydune
+options:
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+  knownRegions: [en, ar, Base]
+packages:
+  GoogleMobileAds:
+    url: https://github.com/googleads/swift-package-manager-google-mobile-ads.git
+    exactVersion: 13.13.0
+  GoogleUserMessagingPlatform:
+    url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git
+    exactVersion: 3.1.0
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    TARGETED_DEVICE_FAMILY: "1,2"
+    SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+    SUPPORTS_MACCATALYST: NO
+    SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+    SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: 1
+    CODE_SIGN_STYLE: Automatic
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  Honeydune:
+    type: application
+    platform: iOS
+    sources: [Honeydune]
+    configFiles:
+      Debug: Sponsorship.xcconfig
+      Release: Sponsorship.xcconfig
+    dependencies:
+      - package: GoogleMobileAds
+      - package: GoogleUserMessagingPlatform
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.honeydune.bakery
+        OTHER_LDFLAGS: "$(inherited) -ObjC"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: Honeydune/Info.plist
+      properties:
+        CFBundleDisplayName: Honeydune
+        GADApplicationIdentifier: $(HONEYDUNE_APP_ID)
+        GADDelayAppMeasurementInit: true
+        HoneyduneAdMode: $(HONEYDUNE_AD_MODE)
+        HoneydunePublicHost: $(HONEYDUNE_PUBLIC_HOST)
+        HoneyduneRewardID: $(HONEYDUNE_REWARD_ID)
+        HoneyduneBreakID: $(HONEYDUNE_BREAK_ID)
+        HoneyduneBannerID: $(HONEYDUNE_BANNER_ID)
+        SKAdNetworkItems:
+          - SKAdNetworkIdentifier: cstr6suwn9.skadnetwork
+          - SKAdNetworkIdentifier: 4fzdc2evr5.skadnetwork
+          - SKAdNetworkIdentifier: 2fnua5tdw4.skadnetwork
+          - SKAdNetworkIdentifier: ydx93a7ass.skadnetwork
+          - SKAdNetworkIdentifier: p78axxw29g.skadnetwork
+          - SKAdNetworkIdentifier: v72qych5uu.skadnetwork
+          - SKAdNetworkIdentifier: ludvb6z3bs.skadnetwork
+          - SKAdNetworkIdentifier: cp8zw746q7.skadnetwork
+          - SKAdNetworkIdentifier: 3sh42y64q3.skadnetwork
+          - SKAdNetworkIdentifier: c6k4g5qg8m.skadnetwork
+          - SKAdNetworkIdentifier: s39g8k73mm.skadnetwork
+          - SKAdNetworkIdentifier: wg4vff78zm.skadnetwork
+          - SKAdNetworkIdentifier: 3qy4746246.skadnetwork
+          - SKAdNetworkIdentifier: f38h382jlk.skadnetwork
+          - SKAdNetworkIdentifier: hs6bdukanm.skadnetwork
+          - SKAdNetworkIdentifier: mlmmfzh3r3.skadnetwork
+          - SKAdNetworkIdentifier: v4nxqhlyqp.skadnetwork
+          - SKAdNetworkIdentifier: wzmmz9fp6w.skadnetwork
+          - SKAdNetworkIdentifier: su67r6k2v3.skadnetwork
+          - SKAdNetworkIdentifier: yclnxrl5pm.skadnetwork
+          - SKAdNetworkIdentifier: t38b2kh725.skadnetwork
+          - SKAdNetworkIdentifier: 7ug5zh24hu.skadnetwork
+          - SKAdNetworkIdentifier: gta9lk7p23.skadnetwork
+          - SKAdNetworkIdentifier: vutu7akeur.skadnetwork
+          - SKAdNetworkIdentifier: y5ghdn5j9k.skadnetwork
+          - SKAdNetworkIdentifier: v9wttpbfk9.skadnetwork
+          - SKAdNetworkIdentifier: n38lu8286q.skadnetwork
+          - SKAdNetworkIdentifier: 47vhws6wlr.skadnetwork
+          - SKAdNetworkIdentifier: kbd757ywx3.skadnetwork
+          - SKAdNetworkIdentifier: 9t245vhmpl.skadnetwork
+          - SKAdNetworkIdentifier: a2p9lx4jpn.skadnetwork
+          - SKAdNetworkIdentifier: 22mmun2rn5.skadnetwork
+          - SKAdNetworkIdentifier: 44jx6755aq.skadnetwork
+          - SKAdNetworkIdentifier: k674qkevps.skadnetwork
+          - SKAdNetworkIdentifier: 4468km3ulz.skadnetwork
+          - SKAdNetworkIdentifier: 2u9pt9hc89.skadnetwork
+          - SKAdNetworkIdentifier: 8s468mfl3y.skadnetwork
+          - SKAdNetworkIdentifier: klf5c3l5u5.skadnetwork
+          - SKAdNetworkIdentifier: ppxm28t8ap.skadnetwork
+          - SKAdNetworkIdentifier: kbmxgpxpgc.skadnetwork
+          - SKAdNetworkIdentifier: uw77j35x4d.skadnetwork
+          - SKAdNetworkIdentifier: 578prtvx9j.skadnetwork
+          - SKAdNetworkIdentifier: 4dzt52r2t5.skadnetwork
+          - SKAdNetworkIdentifier: tl55sbb4fm.skadnetwork
+          - SKAdNetworkIdentifier: c3frkrj4fj.skadnetwork
+          - SKAdNetworkIdentifier: e5fvkxwrpn.skadnetwork
+          - SKAdNetworkIdentifier: 8c4e2ghe7u.skadnetwork
+          - SKAdNetworkIdentifier: 3rd42ekr43.skadnetwork
+          - SKAdNetworkIdentifier: 97r2b46745.skadnetwork
+          - SKAdNetworkIdentifier: 3qcr597p9d.skadnetwork
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleLocalizations: [en, ar]
+        CFBundleDevelopmentRegion: en
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIStatusBarHidden: true
+        UILaunchScreen:
+          UIColorName: LaunchColor
+          UIImageName: LaunchArt
+          UIImageRespectsSafeAreaInsets: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        ITSAppUsesNonExemptEncryption: false
+        LSRequiresIPhoneOS: true
+  HoneyduneTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [HoneyduneTests]
+    dependencies:
+      - target: Honeydune
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.honeydune.bakery.tests
+  HoneyduneUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [HoneyduneUITests]
+    dependencies:
+      - target: Honeydune
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.honeydune.bakery.uitests
+  HoneyduneStoreKitTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: HoneyduneStoreKitTests/PatronPassTests.swift
+      - path: HoneyduneStoreKitTests/Honeydune.storekit
+        buildPhase: resources
+    dependencies:
+      - target: Honeydune
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.honeydune.bakery.storekittests
+        SUPPORTED_PLATFORMS: iphonesimulator
+  HoneyduneStoreUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - HoneyduneStoreUITests
+      - path: HoneyduneStoreKitTests/Honeydune.storekit
+        buildPhase: resources
+    dependencies:
+      - target: Honeydune
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.honeydune.bakery.storeuitests
+        SUPPORTED_PLATFORMS: iphonesimulator
+schemes:
+  HoneyduneLocalStore:
+    build:
+      targets:
+        Honeydune: all
+        HoneyduneStoreKitTests: [test]
+        HoneyduneStoreUITests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: HoneyduneStoreKitTests/Honeydune.storekit
+      environmentVariables:
+        HONEYDUNE_LOCAL_STORE: "1"
+    test:
+      config: Debug
+      environmentVariables:
+        HONEYDUNE_LOCAL_STORE: "0"
+      targets:
+        - name: HoneyduneStoreKitTests
+          parallelizable: false
+        - name: HoneyduneStoreUITests
+          parallelizable: false
+  Honeydune:
+    build:
+      targets:
+        Honeydune: all
+    test:
+      targets:
+        - HoneyduneTests
+        - HoneyduneUITests
+      gatherCoverageData: false
+    archive:
+      config: Release

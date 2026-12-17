@@ -1,0 +1,9 @@
+// iOS AdMob sample units. These never pay out. Keep this file in sample mode locally.
+// Replace all four sample IDs together only in a separately configured distribution build.
+// Optional site for support and privacy. Set only the domain, with no slash.
+HONEYDUNE_PUBLIC_HOST =
+HONEYDUNE_AD_MODE = sample
+HONEYDUNE_APP_ID = ca-app-pub-3940256099942544~1458002511
+HONEYDUNE_REWARD_ID = ca-app-pub-3940256099942544/1712485313
+HONEYDUNE_BREAK_ID = ca-app-pub-3940256099942544/4411468910
+HONEYDUNE_BANNER_ID = ca-app-pub-3940256099942544/2435281174

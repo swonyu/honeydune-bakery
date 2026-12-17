@@ -1,0 +1,5 @@
+// Configure App Store Connect, the permanent Remove Ads product and Game Center first.
+// The App Store build excludes the personal playtest room and free ad-free preview.
+// Supply a reviewed publisher configuration when releasing with real ads.
+CODE_SIGN_ENTITLEMENTS = GameCenter.entitlements
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) HONEYDUNE_GAME_CENTER HONEYDUNE_APP_STORE HONEYDUNE_PUBLISHER
