@@ -130,7 +130,8 @@ final class KitchenReplayTests: XCTestCase {
             for _ in kitchen.menu {
                 let dish = try XCTUnwrap(shift.queue.first?.dish, "Kitchen \(kitchen.id)")
                 if let failure = deliver(dish, in: &shift) {
-                    return XCTFail("Kitchen \(kitchen.id), dish \(dish), tick \(shift.ticks): \(failure)")
+                    XCTFail("Kitchen \(kitchen.id), dish \(dish), tick \(shift.ticks): \(failure)")
+                    return
                 }
                 reached.insert(dish)
             }
@@ -177,7 +178,8 @@ final class KitchenReplayTests: XCTestCase {
             while !shift.ended && shift.completed < kitchen.goal {
                 let dish = try XCTUnwrap(shift.queue.first?.dish, "Kitchen \(kitchen.id)")
                 if let failure = deliver(dish, in: &shift) {
-                    return XCTFail("Kitchen \(kitchen.id), dish \(dish), tick \(shift.ticks): \(failure)")
+                    XCTFail("Kitchen \(kitchen.id), dish \(dish), tick \(shift.ticks): \(failure)")
+                    return
                 }
             }
             XCTAssertGreaterThanOrEqual(shift.medal, 1, "Kitchen \(kitchen.id)")

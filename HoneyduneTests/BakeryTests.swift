@@ -304,7 +304,8 @@ final class BakeryTests: XCTestCase {
 
             let beforeOpening = bakery.coins
             guard bakery.travel(to: destination, now: now) else {
-                return XCTFail("Could not open \(destination) after \(bakery.localServed[origin.id]) local sales with \(beforeOpening) coins")
+                XCTFail("Could not open \(destination) after \(bakery.localServed[origin.id]) local sales with \(beforeOpening) coins")
+                return
             }
             XCTAssertEqual(bakery.district, destination)
             XCTAssertEqual(bakery.branches, destination.id + 1)
